@@ -59,6 +59,10 @@ Movie-Recommendation-System/
 ├── README.md             # Project documentation
 └── requirements.txt      # Dependencies
 ```
+---
+
+## 🌐 Live Application
+🔗 Click here to try the app: https://movie-recommendation-system-qp9nd8sp6pr8ggbtaujzlb.streamlit.app/
 
 ---
 
